@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "checks": [
+    "All required JSON contract fields exist.",
+    "Event candidates include valid dates and source URLs.",
+    "Only verified events are eligible for selection.",
+    "Event evaluation weights total exactly 100.",
+    "All three visual decision agents return category, concept, reason, source and confidence.",
+    "All ten prompt elements are present.",
+    "All confidence values are between 0 and 1.",
+    "Final Generation Prompt is consistent with the preceding nine elements.",
+    "No external API key or model identifier is required by the GPT Native runtime."
+  ]
+}
