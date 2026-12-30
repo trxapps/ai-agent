@@ -1,12 +1,76 @@
 {
-  "Subject": {},
-  "Background": {},
-  "Background Elements": {},
-  "Typography": {},
-  "Composition": {},
-  "Lighting & Rendering": {},
-  "Color Direction": {},
-  "Image Output": {},
-  "Negative Prompt": {},
-  "Final Generation Prompt": {}
+  "Subject": {
+    "value": "",
+    "description": "Primary subject of the Instagram Feed visual.",
+    "source": "",
+    "reason": "",
+    "confidence": 0
+  },
+  "Background": {
+    "value": "",
+    "description": "Environment behind the subject.",
+    "source": "",
+    "reason": "",
+    "confidence": 0
+  },
+  "Background Elements": {
+    "value": [],
+    "description": "Supporting visual elements in the environment.",
+    "source": "",
+    "reason": "",
+    "confidence": 0
+  },
+  "Typography": {
+    "value": "",
+    "description": "Typography direction and text treatment.",
+    "source": "",
+    "reason": "",
+    "confidence": 0
+  },
+  "Composition": {
+    "value": "",
+    "description": "Layout, framing and visual hierarchy.",
+    "source": "",
+    "reason": "",
+    "confidence": 0
+  },
+  "Lighting & Rendering": {
+    "value": "",
+    "description": "Lighting, materials and rendering treatment.",
+    "source": "",
+    "reason": "",
+    "confidence": 0
+  },
+  "Color Direction": {
+    "value": "",
+    "description": "Color palette and its relationship to the event and brand.",
+    "source": "",
+    "reason": "",
+    "confidence": 0
+  },
+  "Image Output": {
+    "value": {
+      "format": "PNG",
+      "aspect_ratio": "4:5",
+      "resolution": "1080x1350"
+    },
+    "description": "Instagram Feed output requirements; defaults may be overridden by user requirements.",
+    "source": "platform_default",
+    "reason": "Portrait feed format is the project default.",
+    "confidence": 1
+  },
+  "Negative Prompt": {
+    "value": [],
+    "description": "Visual artifacts, inaccuracies and unwanted elements to avoid.",
+    "source": "",
+    "reason": "",
+    "confidence": 0
+  },
+  "Final Generation Prompt": {
+    "value": "",
+    "description": "Consolidated generation instruction based on the preceding nine elements.",
+    "source": "prompt_builder",
+    "reason": "",
+    "confidence": 0
+  }
 }
