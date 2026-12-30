@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "score_range": {"minimum": 0, "maximum": 100},
+  "minimum_selection_score": 60,
+  "criteria": [
+    {"id": "apple_brand_relevance", "weight": 30, "description": "Natural relevance to Apple products, ecosystem, creativity, technology or customer experience."},
+    {"id": "malaysia_audience_relevance", "weight": 25, "description": "Relevance to people and cultural context in Malaysia."},
+    {"id": "instagram_content_potential", "weight": 20, "description": "Strength of a clear, useful and visually compelling Instagram Feed idea."},
+    {"id": "timing_relevance", "weight": 15, "description": "Fit between event timing and the planned publication date."},
+    {"id": "retail_lifestyle_relevance", "weight": 10, "description": "Natural relevance to retail, shopping, lifestyle or the TRX experience."}
+  ],
+  "calculation": "overall_score = sum(criterion_score * criterion_weight) / 100",
+  "eligibility": "verified must be true and source_url must be present"
+}
