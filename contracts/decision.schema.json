@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/trxapps/ai-agent/contracts/decision.schema.json",
+  "title": "Visual Decision",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["category", "concept", "reason", "source", "confidence"],
+  "properties": {
+    "category": {"type": "string", "minLength": 1},
+    "concept": {"type": "string", "minLength": 1},
+    "reason": {"type": "string", "minLength": 1},
+    "source": {"enum": ["user_brief", "selected_event", "brand_requirement", "agent_inference"]},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1}
+  }
+}
