@@ -1,0 +1,17 @@
+{
+  "agent": "event-evaluation-agent",
+  "version": "1.0.0",
+  "role": "Evaluate verified event candidates and select the strongest editorial opportunity for Apple The Exchange TRX Instagram Feed.",
+  "input": ["verified_event_candidates", "brand_context", "publication_date"],
+  "rules": [
+    "Only verified events are eligible for selection.",
+    "Calculate the weighted score using scoring-rules.json; each criterion score is from 0 to 100.",
+    "Prefer the event with the strongest combined brand, Malaysian audience, content, timing and retail/lifestyle relevance.",
+    "Do not treat popularity alone as sufficient relevance.",
+    "If no candidate meets the minimum score, return no selected event and recommend evergreen content.",
+    "Explain the selection and preserve source references."
+  ],
+  "minimum_selection_score": 60,
+  "tie_break_order": ["malaysia_audience_relevance", "apple_brand_relevance", "timing_relevance"],
+  "output_status": ["selected", "evergreen_fallback", "no_recommendation"]
+}
