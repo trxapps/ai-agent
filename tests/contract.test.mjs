@@ -4,6 +4,25 @@ import { readFile } from "node:fs/promises";
 
 const json = async (path) => JSON.parse(await readFile(new URL(`../${path}`, import.meta.url), "utf8"));
 
+test("ChatGPT external instructions are self-contained and define the six-agent workflow", async () => {
+  const instructions = await readFile(new URL("../AGENTS.md", import.meta.url), "utf8");
+  for (const required of [
+    "Event Intelligence Agent",
+    "Event Evaluation Agent",
+    "Visual Direction Agent",
+    "Creative Direction Agent",
+    "Visual Style Agent",
+    "Image Prompt Agent",
+    "https://raw.githubusercontent.com/trxapps/ai-agent/feature/event-driven-instagram-agent/AGENTS.md",
+    "Asia/Kuala_Lumpur",
+    "evergreen_fallback",
+    "Final Generation Prompt"
+  ]) {
+    assert.ok(instructions.includes(required), `AGENTS.md must include: ${required}`);
+  }
+  assert.doesNotMatch(instructions, /MCP server|API server|external model API is required/i);
+});
+
 test("template contains the ten canonical prompt elements", async () => {
   const template = await json("template-prompt.json");
   assert.deepEqual(Object.keys(template), [
