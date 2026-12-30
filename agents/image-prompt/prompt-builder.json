@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "element_order": [
+    "Subject",
+    "Background",
+    "Background Elements",
+    "Typography",
+    "Composition",
+    "Lighting & Rendering",
+    "Color Direction",
+    "Image Output",
+    "Negative Prompt",
+    "Final Generation Prompt"
+  ],
+  "dependencies": {
+    "Subject": ["selected_event", "creative_direction"],
+    "Background": ["creative_direction", "visual_style"],
+    "Background Elements": ["selected_event", "Subject"],
+    "Typography": ["visual_direction", "visual_style"],
+    "Composition": ["visual_direction", "Subject"],
+    "Lighting & Rendering": ["visual_style"],
+    "Color Direction": ["brand_context", "selected_event", "visual_style"],
+    "Image Output": ["platform_requirements", "user_requirements"],
+    "Negative Prompt": ["all_visual_decisions", "brand_constraints"],
+    "Final Generation Prompt": ["Subject", "Background", "Background Elements", "Typography", "Composition", "Lighting & Rendering", "Color Direction", "Image Output", "Negative Prompt"]
+  },
+  "element_contract": {
+    "required_fields": ["value", "description", "source", "reason", "confidence"],
+    "confidence_range": [0, 1]
+  },
+  "default_instagram_feed_output": {
+    "aspect_ratio": "4:5",
+    "recommended_resolution": "1080x1350",
+    "format": "PNG",
+    "note": "Use user-provided output requirements when present; this default is a recommendation, not a platform guarantee."
+  }
+}
