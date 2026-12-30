@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/trxapps/ai-agent/contracts/event.schema.json",
+  "title": "Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "category", "region", "start_date", "end_date", "description", "source_url", "verified"],
+  "properties": {
+    "name": {"type": "string", "minLength": 1},
+    "category": {"enum": ["global", "malaysia", "technology", "retail", "lifestyle"]},
+    "region": {"type": "string", "minLength": 1},
+    "start_date": {"type": "string", "format": "date"},
+    "end_date": {"type": "string", "format": "date"},
+    "description": {"type": "string"},
+    "source_url": {"type": "string", "format": "uri"},
+    "source_name": {"type": "string"},
+    "verified": {"type": "boolean"},
+    "source_checked_at": {"type": "string", "format": "date-time"},
+    "content_opportunity": {"type": "string"}
+  }
+}
