@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "presets": [
+    "Event Announcement",
+    "Seasonal Campaign",
+    "Product Showcase",
+    "Product Promotion",
+    "Product Launch",
+    "Brand Awareness",
+    "Lifestyle Campaign",
+    "Celebration Campaign",
+    "Educational Content"
+  ]
+}
