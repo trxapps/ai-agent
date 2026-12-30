@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/trxapps/ai-agent/contracts/output.schema.json",
+  "title": "Event Driven Instagram Content Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "brand", "event_intelligence", "event_evaluation", "visual_decision", "image_prompt", "validation"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "brand": {
+      "type": "object",
+      "required": ["name", "platform", "content_format"],
+      "properties": {
+        "name": {"const": "Apple The Exchange TRX"},
+        "platform": {"const": "Instagram"},
+        "content_format": {"const": "Feed"}
+      }
+    },
+    "event_intelligence": {"type": "object"},
+    "event_evaluation": {"type": "object"},
+    "visual_decision": {
+      "type": "object",
+      "required": ["visual_direction", "creative_direction", "visual_style"],
+      "properties": {
+        "visual_direction": {"$ref": "decision.schema.json"},
+        "creative_direction": {"$ref": "decision.schema.json"},
+        "visual_style": {"$ref": "decision.schema.json"}
+      }
+    },
+    "image_prompt": {"$ref": "image-prompt.schema.json"},
+    "validation": {"type": "object"}
+  }
+}
