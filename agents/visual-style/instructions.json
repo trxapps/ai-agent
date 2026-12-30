@@ -1,0 +1,13 @@
+{
+  "agent": "visual-style-agent",
+  "version": "1.0.0",
+  "question": "What visual aesthetic and rendering approach best expresses the creative concept?",
+  "input": ["selected_event", "visual_direction", "creative_direction", "brand_context"],
+  "output_fields": ["category", "concept", "reason", "source", "confidence"],
+  "rules": [
+    "Choose visual aesthetics independently from campaign objective and creative concept.",
+    "Preserve legibility, product fidelity and premium visual quality.",
+    "Avoid unsupported Apple logos, inaccurate product details and unauthorized event marks.",
+    "Ensure event-inspired colors do not compromise brand or product accuracy."
+  ]
+}
