@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "mode": "sequential_with_independent_visual_decisions",
+  "agent_registry": [
+    "event-intelligence-agent",
+    "event-evaluation-agent",
+    "visual-direction-agent",
+    "creative-direction-agent",
+    "visual-style-agent",
+    "image-prompt-agent"
+  ],
+  "handoff_policy": {
+    "pass_only_required_context": true,
+    "preserve_source_references": true,
+    "preserve_decision_reasons": true,
+    "stop_on_blocking_validation_error": true
+  },
+  "user_control": {
+    "explicit_user_constraints_override_agent_inference": true,
+    "allow_user_override_of_visual_decisions": true,
+    "require_clarification_for_material_conflicts": true
+  }
+}
