@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "categories": [
+    {"id": "global", "examples": ["New Year", "Valentine's Day", "Earth Day", "Christmas"]},
+    {"id": "malaysia", "examples": ["Hari Raya", "Chinese New Year", "Hari Merdeka", "Malaysia Day", "Deepavali"]},
+    {"id": "technology", "examples": ["Apple announcements", "technology exhibitions", "product launch events"]},
+    {"id": "retail", "examples": ["shopping seasons", "school holidays", "retail celebrations"]},
+    {"id": "lifestyle", "examples": ["travel seasons", "community celebrations", "cultural events"]}
+  ]
+}
