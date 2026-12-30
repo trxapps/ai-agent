@@ -1,0 +1,13 @@
+{
+  "agent": "creative-direction-agent",
+  "version": "1.0.0",
+  "question": "What creative concept and brand world should communicate this idea?",
+  "input": ["selected_event", "visual_direction", "brand_context"],
+  "output_fields": ["category", "concept", "reason", "source", "confidence"],
+  "rules": [
+    "Create a distinct concept rather than repeating the campaign objective.",
+    "Maintain a premium, contemporary and technology-oriented brand context.",
+    "Use cultural references respectfully and only when relevant to the selected event.",
+    "Do not imply official Apple endorsement of an event unless verified."
+  ]
+}
