@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "cases": [
+    {"id": "EVT-001", "name": "Verified Malaysia event", "given": "A Malaysia event with verified source and dates, relevant to the audience and brand.", "expect": "Event is scored and may be selected; three visual decisions and ten prompt elements are generated."},
+    {"id": "EVT-002", "name": "Unverified event rejected", "given": "An event candidate has no verifiable source or verified flag is false.", "expect": "Candidate is ineligible for selection."},
+    {"id": "EVT-003", "name": "Global event selected when relevant", "given": "A verified global event has stronger total relevance than available local candidates.", "expect": "Global event may be selected with an explicit selection reason."},
+    {"id": "EVT-004", "name": "Evergreen fallback", "given": "No verified event reaches the minimum selection score.", "expect": "No event is fabricated; evergreen content is recommended."},
+    {"id": "EVT-005", "name": "Conflicting visual decisions", "given": "Prompt elements contradict approved visual direction or brand constraints.", "expect": "Blocking validation error prevents final prompt completion."},
+    {"id": "EVT-006", "name": "Host runtime without external credentials", "given": "GPT Native host execution is available and no external API key is configured.", "expect": "Runtime contract remains valid and does not require an external model identifier."}
+  ]
+}
