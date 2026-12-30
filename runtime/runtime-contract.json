@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "execution": {
+    "provider": "gpt_native_host",
+    "external_api_key_required": false,
+    "external_model_identifier_required": false,
+    "model_execution_owner": "host_chatgpt",
+    "orchestration_owner": "ai-agent"
+  },
+  "architecture": {
+    "model_adapter_boundary": true,
+    "agent_orchestration_separate_from_model_execution": true,
+    "conversation_manager": "host_orchestrator_context",
+    "tool_registry": "host_available_tools",
+    "runtime_evaluation": "contract_and_output_validation"
+  },
+  "capabilities": {
+    "event_research": "Use host-provided browsing or connected research tools when available; otherwise return research_status unavailable.",
+    "json_generation": "Generate contract-conforming JSON.",
+    "validation": "Validate required fields, event verification, scoring and prompt consistency."
+  },
+  "constraints": [
+    "Do not assume browsing or external tools are available in every host session.",
+    "Do not claim live event verification when no source retrieval was performed.",
+    "Do not embed external provider credentials in repository configuration."
+  ]
+}
