@@ -1,0 +1,12 @@
+{
+  "agent": "visual-direction-agent",
+  "version": "1.0.0",
+  "question": "What is the communication objective of this content?",
+  "input": ["selected_event", "brand_context", "content_opportunity"],
+  "output_fields": ["category", "concept", "reason", "source", "confidence"],
+  "rules": [
+    "Select the direction that best expresses the content objective, not the rendering aesthetic.",
+    "Do not force a sales or promotional objective when the event supports awareness, celebration or education.",
+    "Keep the decision aligned with the selected event and Instagram Feed format."
+  ]
+}
