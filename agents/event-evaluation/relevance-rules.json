@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "positive_signals": [
+    "Relevant to Apple ecosystem, creativity, productivity, photography or everyday technology",
+    "Relevant to Malaysian culture, calendar or audience",
+    "Supports an authentic lifestyle or retail storytelling opportunity",
+    "Can be represented without implying an unsupported sponsorship or partnership"
+  ],
+  "negative_signals": [
+    "Unverified event or date",
+    "No meaningful connection to the brand or audience",
+    "Requires misleading claims or unauthorized use of third-party identity",
+    "Event timing makes publication irrelevant or late"
+  ],
+  "fallback": {
+    "type": "evergreen_content",
+    "examples": ["Apple ecosystem tips", "creative workflows", "product education", "everyday technology lifestyle"]
+  }
+}
