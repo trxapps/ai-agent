@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "workflow": "event-driven-instagram-feed",
+  "steps": [
+    {"order": 1, "agent": "event-intelligence-agent", "input": ["current_date", "research_window", "brand_context"], "output": ["event_candidates", "research_status"]},
+    {"order": 2, "agent": "event-evaluation-agent", "input": ["event_candidates", "brand_context", "publication_date"], "output": ["selected_event", "event_score", "selection_reason"]},
+    {"order": 3, "agent": "visual-direction-agent", "input": ["selected_event", "content_opportunity"], "output": ["visual_direction"]},
+    {"order": 4, "agent": "creative-direction-agent", "input": ["selected_event", "visual_direction"], "output": ["creative_direction"]},
+    {"order": 5, "agent": "visual-style-agent", "input": ["selected_event", "visual_direction", "creative_direction"], "output": ["visual_style"]},
+    {"order": 6, "agent": "image-prompt-agent", "input": ["selected_event", "visual_direction", "creative_direction", "visual_style"], "output": ["image_prompt", "validation"]}
+  ],
+  "fallback": {
+    "when": "no_verified_event_meets_minimum_selection_score",
+    "action": "Generate evergreen Apple ecosystem or technology lifestyle content; clearly mark event selection as evergreen_fallback."
+  },
+  "completion": "Return structured JSON only after contract and consistency validation."
+}
