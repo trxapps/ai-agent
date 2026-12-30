@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "checks": [
+    {"id": "CR-001", "rule": "Subject, event and creative concept must describe a coherent content idea."},
+    {"id": "CR-002", "rule": "Background and background elements must support, not compete with, the subject."},
+    {"id": "CR-003", "rule": "Typography and composition must support the visual direction and feed readability."},
+    {"id": "CR-004", "rule": "Lighting and rendering must match the selected visual style."},
+    {"id": "CR-005", "rule": "Color direction must respect brand context and event relevance."},
+    {"id": "CR-006", "rule": "Negative prompt must not negate required subject or brand elements."},
+    {"id": "CR-007", "rule": "Final Generation Prompt must preserve all approved prompt elements."},
+    {"id": "CR-008", "rule": "No unverified partnership, event endorsement, product specification or brand claim."}
+  ],
+  "failure_policy": {
+    "blocking_errors": ["missing_required_element", "unverified_event_claim", "contradictory_prompt_elements"],
+    "warnings": ["low_confidence_inference", "non_blocking_style_mismatch"],
+    "do_not_generate_final_prompt_when_blocking_errors_exist": true
+  }
+}
